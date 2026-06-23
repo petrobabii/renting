@@ -1,0 +1,140 @@
+:root {
+  --slate-50: #f8fafc;
+  --slate-100: #f1f5f9;
+  --slate-200: #e2e8f0;
+  --slate-300: #cbd5e1;
+  --slate-500: #64748b;
+  --slate-600: #475569;
+  --slate-700: #334155;
+  --slate-800: #1e293b;
+  --slate-900: #0f172a;
+}
+
+body {
+  background-color: var(--slate-50);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  color: var(--slate-800);
+}
+
+.app-navbar {
+  background-color: #ffffff;
+  border-bottom: 1px solid var(--slate-200);
+}
+
+.app-navbar .navbar-brand {
+  font-weight: 700;
+  color: var(--slate-900);
+  letter-spacing: -0.02em;
+}
+
+.filter-panel {
+  background-color: #ffffff;
+  border: 1px solid var(--slate-200);
+  border-radius: 8px;
+  padding: 1.25rem 1.5rem;
+}
+
+.apartment-card {
+  border: 1px solid var(--slate-200);
+  border-radius: 8px;
+  overflow: hidden;
+  transition: box-shadow 0.15s ease, transform 0.15s ease;
+}
+
+.apartment-card:hover {
+  box-shadow: 0 4px 16px rgba(15, 23, 42, 0.08);
+  transform: translateY(-2px);
+}
+
+.apartment-card .card-img-top {
+  height: 200px;
+  object-fit: cover;
+}
+
+.price-text {
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: var(--slate-900);
+}
+
+.btn-primary {
+  background-color: var(--slate-800);
+  border-color: var(--slate-800);
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+  background-color: var(--slate-900);
+  border-color: var(--slate-900);
+}
+
+.btn-outline-primary {
+  color: var(--slate-800);
+  border-color: var(--slate-800);
+}
+
+.btn-outline-primary:hover {
+  background-color: var(--slate-800);
+  border-color: var(--slate-800);
+}
+
+.total-cost-box {
+  background-color: var(--slate-50);
+  border: 1px solid var(--slate-200);
+  border-radius: 8px;
+  padding: 1rem 1.25rem;
+}
+
+.empty-state {
+  color: var(--slate-500);
+  text-align: center;
+  padding: 3rem 0;
+}
+
+.pagination .page-item.active .page-link {
+  background-color: var(--slate-800);
+  border-color: var(--slate-800);
+  color: #ffffff;
+}
+
+.pagination .page-link {
+  color: var(--slate-800);
+  border-color: var(--slate-200);
+}
+
+.pagination .page-link:hover {
+  color: var(--slate-900);
+  background-color: var(--slate-100);
+  border-color: var(--slate-200);
+}
+
+.pagination .page-item.active .page-link:hover {
+  background-color: var(--slate-900);
+  border-color: var(--slate-900);
+  color: #ffffff;
+}
+
+.pagination .page-link:focus {
+  box-shadow: 0 0 0 0.25rem rgba(30, 41, 59, 0.25);
+}
+
+.form-range::-webkit-slider-thumb {
+  background-color: var(--slate-800);
+}
+.form-range::-moz-range-thumb {
+  background-color: var(--slate-800);
+}
+
+.form-range::-webkit-slider-thumb:active {
+  background-color: var(--slate-900);
+}
+.form-range::-moz-range-thumb:active {
+  background-color: var(--slate-900);
+}
+
+.form-range:focus::-webkit-slider-thumb {
+  box-shadow: 0 0 0 0.25rem rgba(30, 41, 59, 0.25);
+}
+.form-range:focus::-moz-range-thumb {
+  box-shadow: 0 0 0 0.25rem rgba(30, 41, 59, 0.25);
+}
